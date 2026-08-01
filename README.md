@@ -1,2 +1,2 @@
 # wildsync-client-releases
-Public developer-mode WildSync client release artifacts.
+Public developer-mode WildSync client releases. Enjoy :)
